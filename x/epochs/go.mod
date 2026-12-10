@@ -1,8 +1,6 @@
 module github.com/osmosis-labs/osmosis/x/epochs
 
-go 1.22.11
-
-toolchain go1.23.2
+go 1.24.0
 
 require (
 	cosmossdk.io/core v0.12.0
@@ -32,7 +30,7 @@ require (
 	cosmossdk.io/math v1.4.0 // indirect
 	cosmossdk.io/x/tx v0.13.7 // indirect
 	cosmossdk.io/x/upgrade v0.1.4 // indirect
-	filippo.io/edwards25519 v1.1.0 // indirect
+	filippo.io/edwards25519 v1.2.0 // indirect
 	github.com/99designs/go-keychain v0.0.0-20191008050251-8e49817e8af4 // indirect
 	github.com/99designs/keyring v1.2.2 // indirect
 	github.com/CosmWasm/wasmvm/v2 v2.1.5 // indirect
