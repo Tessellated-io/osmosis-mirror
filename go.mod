@@ -1,8 +1,6 @@
 module github.com/osmosis-labs/osmosis/v29
 
-go 1.22.11
-
-toolchain go1.23.2
+go 1.25
 
 require (
 	cloud.google.com/go/pubsub v1.44.0
@@ -230,7 +228,7 @@ require (
 	github.com/jessevdk/go-flags v1.5.0 // indirect
 	github.com/jmhodges/levigo v1.0.0 // indirect
 	github.com/joho/godotenv v1.5.1
-	github.com/klauspost/compress v1.17.9 // indirect
+	github.com/klauspost/compress v1.20.5 // indirect
 	github.com/lib/pq v1.10.9 // indirect
 	github.com/magiconair/properties v1.8.7 // indirect
 	github.com/mattn/go-colorable v0.1.13 // indirect
