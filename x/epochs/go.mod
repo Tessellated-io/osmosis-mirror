@@ -1,8 +1,6 @@
 module github.com/osmosis-labs/osmosis/x/epochs
 
-go 1.22.11
-
-toolchain go1.23.2
+go 1.25
 
 require (
 	cosmossdk.io/core v0.12.0
@@ -108,7 +106,7 @@ require (
 	github.com/improbable-eng/grpc-web v0.15.0 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/jmhodges/levigo v1.0.0 // indirect
-	github.com/klauspost/compress v1.17.9 // indirect
+	github.com/klauspost/compress v1.20.5 // indirect
 	github.com/kr/pretty v0.3.1 // indirect
 	github.com/kr/text v0.2.0 // indirect
 	github.com/lib/pq v1.10.9 // indirect
