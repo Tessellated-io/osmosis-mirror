@@ -1,8 +1,6 @@
 module github.com/osmosis-labs/osmosis/v29
 
-go 1.22.11
-
-toolchain go1.23.2
+go 1.26.0
 
 require (
 	cloud.google.com/go/pubsub v1.44.0
@@ -271,7 +269,7 @@ require (
 	golang.org/x/mod v0.19.0 // indirect
 	golang.org/x/net v0.34.0 // indirect
 	golang.org/x/sync v0.10.0 // indirect
-	golang.org/x/sys v0.30.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/term v0.28.0 // indirect
 	golang.org/x/text v0.21.0 // indirect
 	golang.org/x/tools v0.23.0 // indirect
