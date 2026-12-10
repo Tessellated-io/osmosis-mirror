@@ -1,8 +1,6 @@
 module github.com/osmosis-labs/osmosis/x/epochs
 
-go 1.22.11
-
-toolchain go1.23.2
+go 1.26.0
 
 require (
 	cosmossdk.io/core v0.12.0
@@ -162,7 +160,7 @@ require (
 	golang.org/x/crypto v0.32.0 // indirect
 	golang.org/x/net v0.34.0 // indirect
 	golang.org/x/sync v0.10.0 // indirect
-	golang.org/x/sys v0.29.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/term v0.28.0 // indirect
 	golang.org/x/text v0.21.0 // indirect
 	google.golang.org/genproto v0.0.0-20240701130421-f6361c86f094 // indirect
